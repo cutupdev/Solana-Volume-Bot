@@ -98,5 +98,5 @@ npm start
 ## Contact
 If you want advanced version, contact with me
 
-### Twitter: https://x.com/januscutup 
+### Twitter: https://x.com/devcutup
 ### Telegram: https://t.me/DevCutup
