@@ -1,8 +1,8 @@
-# Raydium Volume Bot
+# Solana Volume Bot
 
-This solana raydium volume bot is designed to increase token volume on solana raydium. Distribution of SOL to multiple wallets and execute automated buy and sell transactions on the Solana Raydium platform.
+This solana volume bot is designed to increase token volume on solana DEXs - pumpfun, pumpswap, meteora, raydium and bagsapp. Distribution of SOL to multiple wallets and execute automated buy and sell transactions on the Solana DEXs.
 
-## It's the version for basic functions of volume bot, so I have another advanced version for big live tokens. So, if you want better version, feel free to reach out of me.
+#### It's the version for basic functions of volume bot, so I have another advanced version for big live tokens. So, if you want better version, feel free to reach out of me.
 
 ## Features
 
@@ -16,7 +16,7 @@ This solana raydium volume bot is designed to increase token volume on solana ra
 
 ## Current Version's Demerits
 - ❌ **No JITO mode**: Jito mode was not there to make transaction speed higher.
-- ❌ **Repetitive buy and sell with one wallet**: The last version of the Raydium Volume Bot used fixed wallets, so it was apparent on DexScreener that some wallets performed repetitive buy and sell actions.
+- ❌ **Repetitive buy and sell with one wallet**: The last version of the solana Volume Bot used fixed wallets, so it was apparent on DexScreener that some wallets performed repetitive buy and sell actions.
 - ❌ **No increase in the number of makers**: It didn't increase the number of pool makers, only the volume.
 - ❌ **Gathering token instead of SOL**: When gathering, if there were tokens left, it didn't sell them before gathering. Instead, it just gathered tokens to the main wallet.
 - ❌ **Equal number of buys and sells**: One-time buy and one-time sell actions left sell pressure at the end, as there was always a sell at the end of the volume operation.
@@ -77,8 +77,8 @@ LOG_LEVEL=info               # Logging level (info, debug, error)
 ## Usage
 1. Clone the repository
 ```
-git clone https://github.com/cutupdev/Raydium-Volume-Bot.git
-cd Raydium-Volume-Bot
+git clone https://github.com/cutupdev/Solana-Volume-Bot.git
+cd Solana-Volume-Bot
 ```
 2. Install dependencies
 ```
