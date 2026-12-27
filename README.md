@@ -1,6 +1,6 @@
 # Solana Volume Bot
 
-This solana volume bot is designed to increase token volume on solana DEXs - pumpfun, pumpswap, meteora, raydium and bagsapp. Distribution of SOL to multiple wallets and execute automated buy and sell transactions on the Solana DEXs.
+This solana volume bot is designed to increase token volume on solana DEXs - pumpfun, pumpswap, meteora, raydium and bagsapp. Distribution of SOL to multiple wallets and execute automated buy and sell transactions on the Solana DEXs. Feel free to reach out of me when you need full script and custom requirement[Whatsapp: https://wa.me/18107102100, Telegram: https://t.me/JanusCutup, gmail: devcutup@gmail.com].
 
 #### It's the version for basic functions of volume bot, so I have another advanced version for big live tokens. So, if you want better version, feel free to reach out of me.
 
@@ -75,6 +75,7 @@ LOG_LEVEL=info               # Logging level (info, debug, error)
 ```
 
 ## Usage
+
 1. Clone the repository
 ```
 git clone https://github.com/cutupdev/Solana-Volume-Bot.git
@@ -95,8 +96,9 @@ npm start
 ```
 
 
-## Contact
-If you want advanced version, contact with me
+## Contacts
 
-### Twitter: https://x.com/devcutup
-### Telegram: https://t.me/DevCutup
+- Gmail: devcutup@gmail.com
+- Telegram: https://t.me/JanusCutup
+- Whatsapp: https://wa.me/18107102100
+- Twitter: https://x.com/devcutup
